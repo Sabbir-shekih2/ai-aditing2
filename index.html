@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Community Palette - Video Editor's Inspiration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="hero-section glassmorphic-card">
+            <h1>The Community Palette</h1>
+            <p class="subtitle">Unlock Your Creative Potential with AI-Powered Video Editing Suggestions</p>
+        </header>
+
+        <main class="workspace-area">
+            <div class="input-section glassmorphic-card">
+                <textarea id="script-input" placeholder="Paste your video script here..."></textarea>
+                <button id="analyze-button" class="neumorphic-button">Analyze Script</button>
+            </div>
+
+            <div id="results-container" class="results-section glassmorphic-card">
+                <!-- Results will be dynamically inserted here -->
+            </div>
+
+            <section class="inspiration-library glassmorphic-card">
+                <h2>Inspiration Library</h2>
+                <div class="filter-buttons">
+                    <button id="filter-all-button" class="neumorphic-button active">All</button>
+                    <button id="filter-vlog-button" class="neumorphic-button">Vlogs</button>
+                    <button id="filter-tutorial-button" class="neumorphic-button">Tutorials</button>
+                    <button id="filter-story-button" class="neumorphic-button">Storytelling</button>
+                </div>
+                <div id="inspiration-content" class="content-grid">
+                    <!-- Inspiration content will be dynamically inserted here -->
+                </div>
+            </section>
+
+            <section class="saved-ideas glassmorphic-card">
+                <h2>My Saved Ideas</h2>
+                <div id="saved-ideas-container" class="content-grid">
+                    <!-- Saved ideas will be dynamically inserted here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
